@@ -17,7 +17,7 @@ static void print_help(const char *program) {
           "cycles: от 1. Времена: от 0 ms; eat_min и max_wait положительные.\n"
           "think_max >= think_min, eat_max >= eat_min. Только fifo.\n"
           "Числа содержат только цифры 0–9 и помещаются в int (до %d).\n"
-          "time_limit=0 отключает общий лимит; display_delay пока зарезервирован.\n"
+          "time_limit=0 отключает общий лимит; display_delay задаёт интервал снимков.\n"
           "По умолчанию: 5 3 500 1500 400 1000 5000 120 42 fifo 60000.\n"
           "Пример: %s 127.0.0.1 5050 5 3 500 1500 400 1000 5000 0 42 fifo 60000\n",
           program, MAX_PHILOSOPHERS, INT_MAX, program);
